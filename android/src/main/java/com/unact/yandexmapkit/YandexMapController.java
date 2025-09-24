@@ -110,6 +110,7 @@ public class YandexMapController implements
 
      rootController = new MapObjectCollectionController(
       mapView.getMapWindow().getMap().getMapObjects(),
+      
       "root_map_object_collection",
       new WeakReference<>(this)
     );
