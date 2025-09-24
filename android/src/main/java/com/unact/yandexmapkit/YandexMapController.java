@@ -109,7 +109,7 @@ public class YandexMapController implements
     methodChannel.setMethodCallHandler(this);
 
     rootController = new MapObjectCollectionController(
-        mapView.getMapWindow().getMap().mapObjects,
+        mapView.getMapWindow().getMap().mapObjects(),
         "root_map_object_collection",
         new WeakReference<>(this)
     );
