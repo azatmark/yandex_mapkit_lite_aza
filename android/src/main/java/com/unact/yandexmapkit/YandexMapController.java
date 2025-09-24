@@ -108,10 +108,10 @@ public class YandexMapController implements
     methodChannel = new MethodChannel(messenger, "yandex_mapkit/yandex_map_" + id);
     methodChannel.setMethodCallHandler(this);
 
-    rootController = new MapObjectCollectionController(
-        mapView.getMapWindow().getMap().mapObjects(),
-        "root_map_object_collection",
-        new WeakReference<>(this)
+     rootController = new MapObjectCollectionController(
+      mapView.getMapWindow().getMap().getMapObjects(),
+      "root_map_object_collection",
+      new WeakReference<>(this)
     );
 
     mapView.getMapWindow().getMap().addInputListener(this);
